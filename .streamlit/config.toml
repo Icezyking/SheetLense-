@@ -1,1 +1,10 @@
-.streamlit/config.toml
+[theme]
+base = "light"
+primaryColor = "#B07560"
+backgroundColor = "#CDB0A1"
+secondaryBackgroundColor = "#DDDDCF"
+textColor = "#492718"
+font = "sans serif"
+
+[server]
+maxUploadSize = 200
